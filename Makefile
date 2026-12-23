@@ -20,3 +20,9 @@ test: say
 	
 	
 
+copyin:copyin.c
+	$(CC) $(CFLAGS) copyin.c -o copyin
+
+
+count:wc.c
+	$(CC) $(CFLAGS) wc.c -o count  
